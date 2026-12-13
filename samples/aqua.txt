@@ -1,0 +1,37 @@
+🛰️  OrbitCheck report — AQUA:GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA
+    network=public  generated=2026-12-13T11:36:46+00:00
+    SCORE 90/100  GRADE A
+
+Facts:
+  supply: 79947312950.91968
+  holders: 192224
+  liquidity_pools: 1295
+  contract_id: CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK
+  claimable_balances: 42095
+  issuer_flags: {'auth_required': False, 'auth_revocable': False, 'auth_immutable': False, 'auth_clawback_enabled': False}
+  home_domain: aqua.network
+  issuer_xlm_balance: 33705.9915797
+  toml_url: https://aqua.network/.well-known/stellar.toml
+  toml_org: Aquarius
+  dex_bid_depth_xlm_top20: 888.68
+  dex_ask_depth_asset_top20: 18136553.98
+  dex_spread_pct: 0.357
+  recent_trades_sampled: 50
+  last_trade_at: 2026-12-13T11:36:16Z
+
+Findings:
+  ✅ [info] Large holder base: 192,224 trustlines.
+  ✅ [info] No issuer control flags set (no clawback, no revocable, no auth-required).
+  ✅ [info] Asset listed in aqua.network stellar.toml (org: Aquarius).
+  ⚠️ [warn -10] Thin DEX bids: ~889 XLM across top 20 levels.
+
+Report SHA-256: 4edd71ac9dd3c9c6ce6b8e873585b609cff7e405583647fe7b34116280010020
+{
+  "attester_account": "GD3RMDZRY6JWSXR2XAIIFHLJWAL22553NBGWMGU6SAZ2O5WCQIRFPE2T",
+  "report_sha256": "4edd71ac9dd3c9c6ce6b8e873585b609cff7e405583647fe7b34116280010020",
+  "data_key": "oc:AQUA:4edd71ac9dd3c9c6",
+  "tx_hash": "29bcc2a1bb52da063d72ff9e064afacced81d2ca2688c80e4f6f1ec3143fcad2",
+  "ledger": 6227633,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/29bcc2a1bb52da063d72ff9e064afacced81d2ca2688c80e4f6f1ec3143fcad2",
+  "horizon": "https://horizon-testnet.stellar.org/transactions/29bcc2a1bb52da063d72ff9e064afacced81d2ca2688c80e4f6f1ec3143fcad2"
+}

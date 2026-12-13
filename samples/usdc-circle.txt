@@ -1,0 +1,38 @@
+🛰️  OrbitCheck report — USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN
+    network=public  generated=2026-12-13T11:36:03+00:00
+    SCORE 85/100  GRADE A
+
+Facts:
+  supply: 276745085.7465606
+  holders: 2644672
+  liquidity_pools: 920
+  contract_id: CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75
+  claimable_balances: 1967
+  issuer_flags: {'auth_required': False, 'auth_revocable': True, 'auth_immutable': False, 'auth_clawback_enabled': False}
+  home_domain: circle.com
+  issuer_xlm_balance: 32122.3642843
+  toml_url: https://circle.com/.well-known/stellar.toml
+  toml_org: Circle Internet Financial, LLC
+  anchored: True
+  dex_bid_depth_xlm_top20: 676708.92
+  dex_ask_depth_asset_top20: 3883.53
+  dex_spread_pct: 0.138
+  recent_trades_sampled: 50
+  last_trade_at: 2026-12-13T11:36:01Z
+
+Findings:
+  ✅ [info] Large holder base: 2,644,672 trustlines.
+  ⚠️ [warn -15] Issuer can revoke trustline authorization (auth_revocable) — your balance can be frozen.
+  ✅ [info] Asset listed in circle.com stellar.toml (org: Circle Internet Financial, LLC).
+  ✅ [info] DEX bid depth ~676,709 XLM (top 20 levels).
+
+Report SHA-256: bcde6840988a3fab984cee21be3412b87f7d9f28c84e71d4ee0190e5d4dfcbf7
+{
+  "attester_account": "GD3RMDZRY6JWSXR2XAIIFHLJWAL22553NBGWMGU6SAZ2O5WCQIRFPE2T",
+  "report_sha256": "bcde6840988a3fab984cee21be3412b87f7d9f28c84e71d4ee0190e5d4dfcbf7",
+  "data_key": "oc:USDC:bcde6840988a3fab",
+  "tx_hash": "1df4a22cd29efd19da48389d5095a91725099b56cca34008fbbf40bde2f6b3ff",
+  "ledger": 6227626,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/1df4a22cd29efd19da48389d5095a91725099b56cca34008fbbf40bde2f6b3ff",
+  "horizon": "https://horizon-testnet.stellar.org/transactions/1df4a22cd29efd19da48389d5095a91725099b56cca34008fbbf40bde2f6b3ff"
+}

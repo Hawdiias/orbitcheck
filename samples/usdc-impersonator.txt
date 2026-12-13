@@ -1,0 +1,36 @@
+🛰️  OrbitCheck report — USDC:GDZQBLR2WK27FPGFJP3AU54AV4RFWEGWIGQNVXUNEKNVEPJXDBCVWXLM
+    network=public  generated=2026-12-13T11:36:27+00:00
+    SCORE 40/100  GRADE D
+
+Facts:
+  supply: 99954190000.0
+  holders: 423
+  liquidity_pools: 0
+  contract_id: None
+  claimable_balances: 0
+  issuer_flags: {'auth_required': False, 'auth_revocable': False, 'auth_immutable': False, 'auth_clawback_enabled': False}
+  home_domain: wxlmflip.com
+  issuer_xlm_balance: 24.9996687
+  toml_url: https://wxlmflip.com/.well-known/stellar.toml
+  dex_bid_depth_xlm_top20: 0.0
+  dex_ask_depth_asset_top20: 0
+  recent_trades_sampled: 0
+
+Findings:
+  ⚠️ [warn -15] Small holder base: 423 trustlines.
+  ⚠️ [warn -10] No AMM liquidity pools for this asset.
+  ✅ [info] No issuer control flags set (no clawback, no revocable, no auth-required).
+  ⚠️ [warn -15] home_domain wxlmflip.com set but stellar.toml could not be fetched/parsed.
+  ⚠️ [warn -10] Thin DEX bids: ~0 XLM across top 20 levels.
+  ⚠️ [warn -10] No recent DEX trades against XLM found.
+
+Report SHA-256: a769ed6da864310bef2ebecb3fcc01cefa03201e7df8587d3117b79dfa9c0030
+{
+  "attester_account": "GD3RMDZRY6JWSXR2XAIIFHLJWAL22553NBGWMGU6SAZ2O5WCQIRFPE2T",
+  "report_sha256": "a769ed6da864310bef2ebecb3fcc01cefa03201e7df8587d3117b79dfa9c0030",
+  "data_key": "oc:USDC:a769ed6da864310b",
+  "tx_hash": "65ff31690ecad0e497e37ecb817f7e293fb3482ac73fa26b747ad842830fff38",
+  "ledger": 6227629,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/65ff31690ecad0e497e37ecb817f7e293fb3482ac73fa26b747ad842830fff38",
+  "horizon": "https://horizon-testnet.stellar.org/transactions/65ff31690ecad0e497e37ecb817f7e293fb3482ac73fa26b747ad842830fff38"
+}
